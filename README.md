@@ -1,54 +1,86 @@
-## Tools Used
 # Network & Web Security Lab
 
-A hands-on cybersecurity project involving network scanning, packet analysis, intrusion detection and web application security testing.
+A hands-on cybersecurity project covering network scanning, packet analysis, intrusion detection, and web application security testing.
 
-## Tools Used
-- Ubuntu WSL
-- Nmap 7.98
-- Wireshark / TShark
-- Suricata 8.0.3
-- OWASP Juice Shop
-- OWASP ZAP 2.17.1
-- cURL
+## Project Overview
 
-## Experiments
+This project demonstrates practical security assessment techniques using industry-standard tools in a controlled local lab environment.
 
-### 1. Nmap
-- Performed baseline network scanning on localhost.
-- Identified open TCP ports and services.
-- Detected the Juice Shop service on port 3000.
+## Objectives
 
-### 2. Wireshark
+- Identify open ports and running services.
+- Capture and analyse network traffic.
+- Configure custom IDS detection rules.
+- Perform web application security testing.
+- Document security observations and recommendations.
+
+## Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Ubuntu WSL | Lab environment |
+| Nmap 7.98 | Network scanning |
+| Wireshark / TShark | Packet analysis |
+| Suricata 8.0.3 | Intrusion detection |
+| OWASP Juice Shop | Vulnerable web application |
+| OWASP ZAP 2.17.1 | Web security assessment |
+| cURL | HTTP request testing |
+
+## Practical Experiments
+
+### 1. Network Scanning – Nmap
+
+- Performed baseline scanning of localhost.
+- Identified accessible services and open ports.
+- Detected OWASP Juice Shop on TCP port 3000.
+- Identified a temporary HTTP server on port 8000.
+
+### 2. Network Traffic Analysis – Wireshark
+
 - Captured local HTTP traffic.
-- Inspected TCP communication, HTTP requests and responses.
+- Inspected TCP communication and HTTP requests.
 - Analysed traffic generated while accessing Juice Shop.
+- Used filters to inspect relevant packets.
 
-### 3. Suricata
-- Created and validated custom IDS detection rules.
+### 3. Intrusion Detection – Suricata
+
+- Created and validated custom IDS rules.
 - Analysed saved packet captures in offline mode.
-- Processed 5,872 packets and recorded 348 matches for traffic directed to port 3000.
+- Processed 5,872 packets and recorded 348 rule matches for traffic directed to port 3000.
 - Generated and reviewed IDS alerts.
 
-Note: Rule matches do not independently confirm malicious activity.
+Note: Rule matches indicate traffic matching a configured signature and do not independently confirm malicious activity.
 
-### 4. OWASP ZAP
-- Performed an automated scan of the locally hosted OWASP Juice Shop.
-- Documented CSP header and CORS configuration alerts.
-- Reviewed informational observations.
-- Recorded authentication and response-header checks.
+### 4. Web Application Security Testing – OWASP ZAP
 
-Scanner findings require manual validation before being considered confirmed vulnerabilities.
+- Performed an automated scan against the locally hosted Juice Shop.
+- Documented Content Security Policy (CSP) and CORS configuration alerts.
+- Reviewed authentication and HTTP response headers.
+- Recorded scanner observations for further manual validation.
 
-## Key Learning
-- Network reconnaissance and service identification.
-- Packet capture and traffic inspection.
-- Signature-based intrusion detection.
-- Web application security assessment.
-- Security findings documentation.
+Scanner findings are not automatically confirmed exploitable vulnerabilities.
 
-## Disclaimer
-All testing was conducted in a local educational lab using the intentionally vulnerable OWASP Juice Shop application. No unauthorised systems were tested.
+## Key Security Observations
 
-## Author
-Vedika Aggarwal
+- Nmap identified accessible local services.
+- Wireshark provided visibility into application traffic.
+- Suricata generated signature-based IDS alerts.
+- ZAP highlighted HTTP security-header and CORS configuration issues for review.
+- Unauthenticated API requests returned HTTP 401.
+- Authenticated identity checks returned the logged-in test account.
+
+## Repository Structure
+
+```text
+network-web-security-lab/
+├── README.md
+├── network-security/
+│   ├── captures/
+│   ├── findings.md
+│   ├── nmap-analysis.md
+│   ├── wireshark-analysis.md
+│   └── suricata/
+└── web-application-security/
+    ├── evidence/
+    ├── zap-scan-report.md
+    └── zap-session/
