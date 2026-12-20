@@ -1,0 +1,21 @@
+[209168 - Suricata-Main] 2026-12-20 09:02:58 Notice: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+[209168 - Suricata-Main] 2026-12-20 09:02:58 Info: cpu: CPUs/cores online: 8
+[209168 - Suricata-Main] 2026-12-20 09:02:58 Info: suricata: Setting engine mode to IDS mode by default
+[209168 - Suricata-Main] 2026-12-20 09:02:58 Info: exception-policy: master exception-policy set to: auto
+[209168 - Suricata-Main] 2026-12-20 09:02:58 Info: suricata: Preparing unexpected signal handling
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: detect: 1 rule files processed. 1 rules successfully loaded, 0 rules failed, 0 rules skipped
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: detect: 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Notice: mpm-hs: Rule group caching - loaded: 0 newly cached: 0 total cacheable: 0
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[209170 - RX#01] 2026-12-20 09:02:59 Info: pcap: Starting file run for /mnt/c/Users/vedik/wireshark-juiceshop.pcapng
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Notice: threads: Threads created -> RX: 1 W: 8 FM: 1 FR: 1   Engine started.
+[209170 - RX#01] 2026-12-20 09:02:59 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[209170 - RX#01] 2026-12-20 09:02:59 Info: pcap: pcap file /mnt/c/Users/vedik/wireshark-juiceshop.pcapng end of file reached (pcap err code 0)
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Notice: suricata: Signal Received.  Stopping engine.
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: suricata: time elapsed 0.270s
+[209170 - RX#01] 2026-12-20 09:02:59 Notice: pcap: read 1 file, 5872 packets, 2002125 bytes
+[209168 - Suricata-Main] 2026-12-20 09:02:59 Info: counters: Alerts: 348

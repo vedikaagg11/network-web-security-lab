@@ -1,0 +1,17 @@
+# Exclude downloaded Juice Shop source
+web-application-security/juice-shop/
+
+# Exclude ZAP working session files
+web-application-security/zap-session/*.session
+web-application-security/zap-session/*.session.data
+web-application-security/zap-session/*.session.lock
+web-application-security/zap-session/*.session.log
+web-application-security/zap-session/*.session.properties
+web-application-security/zap-session/*.session.script
+
+# Exclude raw packet captures
+network-security/captures/*.pcap
+network-security/captures/*.pcapng
+
+# Exclude all ZAP working-session files
+web-application-security/zap-session/

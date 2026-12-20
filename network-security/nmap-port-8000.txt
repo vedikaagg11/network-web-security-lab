@@ -1,0 +1,9 @@
+# Nmap 7.98 scan initiated Sat Dec 19 06:11:30 2026 as: nmap -sV -p 8000 -oN /home/vedik/network-web-security-lab/network-security/nmap-port-8000.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0012s latency).
+
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.14.4)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 19 06:11:37 2026 -- 1 IP address (1 host up) scanned in 7.25 seconds

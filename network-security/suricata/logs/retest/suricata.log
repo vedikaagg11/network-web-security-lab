@@ -1,0 +1,20 @@
+[3667 - Suricata-Main] 2026-12-19 07:38:13 Notice: suricata: This is Suricata version 8.0.3 RELEASE running in USER mode
+[3667 - Suricata-Main] 2026-12-19 07:38:13 Info: cpu: CPUs/cores online: 8
+[3667 - Suricata-Main] 2026-12-19 07:38:13 Info: suricata: Setting engine mode to IDS mode by default
+[3667 - Suricata-Main] 2026-12-19 07:38:13 Info: exception-policy: master exception-policy set to: auto
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: suricata: Preparing unexpected signal handling
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: logopenfile: fast output device (regular) initialized: fast.log
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: logopenfile: stats output device (regular) initialized: stats.log
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: detect: 1 rule files processed. 1 rules successfully loaded, 0 rules failed, 0 rules skipped
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: detect: 1 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 1 inspect application layer, 0 are decoder event only
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Notice: mpm-hs: Rule group caching - loaded: 1 newly cached: 0 total cacheable: 1
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[3669 - RX#01] 2026-12-19 07:38:14 Info: pcap: Starting file run for /home/vedik/network-web-security-lab/network-security/captures/http-traffic.pcap
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Notice: threads: Threads created -> RX: 1 W: 8 FM: 1 FR: 1   Engine started.
+[3669 - RX#01] 2026-12-19 07:38:14 Info: pcap: pcap file /home/vedik/network-web-security-lab/network-security/captures/http-traffic.pcap end of file reached (pcap err code 0)
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Notice: suricata: Signal Received.  Stopping engine.
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: suricata: time elapsed 0.145s
+[3669 - RX#01] 2026-12-19 07:38:14 Notice: pcap: read 1 file, 11 packets, 976 bytes
+[3667 - Suricata-Main] 2026-12-19 07:38:14 Info: counters: Alerts: 1
